@@ -1,4 +1,4 @@
-# testy
+# testpdf
 
 To install dependencies:
 
